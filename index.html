@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafezim da Rá</title>
+    <link rel="icon" href="fotos/iconcoffe.ico" type="image/x-icon">
+      <!--Link Javascript-->
+      <script  async src="script.js"></script>
+      <!-- css  -->
+      <link rel="stylesheet" href="style.css">
+      <!-- link do boxIcons  -->
+      
+       <!-- font awesome cdn link  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+      <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+      <!--Fonte-Google-->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <!--Cabeçalho-->
+    <header class="cabecalho">
+
+        <a href="index.html" class="logo">
+            <img src="fotos/cafezni.png" alt="">
+        </a>
+        <!--Opcoes do cabeçalho-->
+        <nav class="menu-opcoes">
+            <a href="Cafe.html">Café</a>
+            <a href="Dicas.html">Dicas</a>
+            <a href="Sobre.html">Sobre</a>
+            <a href="Contato.html">Contatos</a>
+        </nav>
+        <!--Icones do cabecalho-->
+        <div class="icon">
+          
+            <a href="carrinho.html"><div class='bx bx-cart' id="bx-cart" ></div> </a> 
+             <a href="login.html"><button class="login-btn">
+            <div class='bx bx-user' id="bx-user">
+          
+            </div></a>
+        </button>
+        </div>
+         
+      </header>
+      <!--Banner-->
+      <section class="carousel9">
+        <div class="carousel">
+          <div class="carousel-images">
+              <img src="fotos/carrossel1.png" alt="Imagem 1">
+              <img src="fotos/carrossel2.png" alt="Imagem 2">
+              <img src="fotos/carrossel3.png" alt="Imagem 3">
+          </div>
+          <button class="prev">&#10094;</button>
+          <button class="next">&#10095;</button>
+      </div>
+        </section>
+   <!-- menu de produtos -->
+   
+   <section class="produtos" id="menu">
+    <h1 class="titulos" id="cafes"> Produtos</h1>
+    <div class="box-container">
+
+        <div class="box">
+            <div class="teste">
+            <img src="fotos/6.jpg" alt="cafezin" class="image cafe1">
+            <img src="fotos/cafezin.png" alt="cafezin2" class="image cafe12">
+            </div>
+            <h3>Cafezim da Rá</h3>
+            <div class="price">R$40,00 </div>
+            <div class="btn-comprar">
+            <button class="button" onclick="addToCart('Cafezin da Rá', 40)">Adicionar ao Carrinho</button></div>
+        </div>
+   
+        <div class="box">
+            <div class="teste">
+            <img src="fotos/7.jpg" alt="" class="image cafe1">
+            <img src="fotos/cafezin2.png" alt="" class="image cafe12">
+            </div>
+            <h3>Cafezim da Rá II</h3>
+            <div class="price">R$40,00</div>
+            <div class="btn-comprar">
+            <button onclick="addToCart('Cafezin da Rá', 40)">Adicionar ao Carrinho</button></div>
+        </div>
+
+        <div class="box">
+            <div class="teste">
+            <img src="fotos/9.jpg" alt="" class="image cafe1">
+            <img src="fotos/mares de morro.png" alt="" class="image cafe12">
+            </div>
+            <h3>Mares de Morros I</h3>
+            <div class="price">R$ 32,00</div>
+            <div class="btn-comprar">
+            <button onclick="addToCart('Cafezin da Rá', 32)">Adicionar ao Carrinho</button></div>
+        </div>
+
+        <div class="box">
+            <div class="teste">
+            <img src="fotos/10.jpg" alt="" class="image cafe1">
+            <img src="fotos/Mares de morro 2.png" alt="" class="image cafe12">
+            </div>
+            <h3>Mares de Morros II</h3>
+            <div class="price">R$32,00</div>
+            <div class="btn-comprar">
+            <button onclick="addToCart('Cafezin da Rá', 32)">Adicionar ao Carrinho</button></
+        </div>
+
+
+    </div>
+</section>
+    
+    
+        <section class="informativo">
+            <h1 class="titulos">Dicas e Curiosidades</h1>
+            <div class="row">
+                <img src="fotos/xicara.jpg" alt="Xícara de Café">
+                <div class="content">
+                    <h3>Porque o café é tão Especial?</h3>
+                    <br>
+                    <p>Tomar um café curto é uma experiência única e revigorante. Com uma concentração intensa de sabor e aroma, este tipo de café é ideal para aqueles que apreciam a pureza e a intensidade do grão.
+                    O café curto, ou "espresso", é preparado com menos água, resultando em uma bebida mais forte e encorpada.
+                     É perfeito para dar aquele impulso de energia pela manhã ou após uma refeição.
+                    Além disso, a sua rápida preparação o torna conveniente para o dia a dia agitado, proporcionando um momento de prazer e energia instantânea.</p>
+                    <a href="Dicas.html" class="btn_info">Ler Mais</a>
+                </div>
+            </div>
+        </section>
+    
+    
+    <!-- Fale Conosco  -->
+    <section class="contact" id="contact">
+
+        <h1 class="titulos"> Fale Conosco </h1>
+    
+        <div class="row">
+    
+            <!--<iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30153.788252261566!2d72.82321484621745!3d19.141690214227783!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b63aceef0c69%3A0x2aa80cf2287dfa3b!2sJogeshwari%20West%2C%20Mumbai%2C%20Maharashtra%20400047!5e0!3m2!1sen!2sin!4v1629452077891!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>-->
+            <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d467692.39536245656!2d-46.924941164668596!3d-23.68143466479646!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce448183a461d1%3A0x9ba94b08ff335bae!2sS%C3%A3o%20Paulo%2C%20State%20of%20S%C3%A3o%20Paulo%2C%20Brazil!5e0!3m2!1sen!2sin!4v1722515253250!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+            
+            <form id="contact-form">
+                <h3>Entre em Contato</h3>
+                <div class="inputBox">
+                    <span class="fas fa-user"></span>
+                    <input type="text" placeholder="Nome" required>
+                </div>
+                <div class="inputBox">
+                    <span class="fas fa-envelope"></span>
+                    <input type="email" placeholder="E-mail" required>
+                </div>
+                <div class="inputBox">
+                    <span class="fas fa-phone"></span>
+                    <input type="number" placeholder="Telefone" required>
+                </div>
+                <div class="inputBox">
+                    <input type="text" placeholder="Escreva sua mensagem..." required>
+                </div>
+                <input type="submit" value="Enviar" class="btn-contato">
+                <div id="message" class="message"></div>
+            </form>
+           
+        </div>
+    
+    </section>
+    <!-- Rodapé  -->
+    <section class="footer">
+          
+        <div class="share">
+            <h1>Nossas Redes Sociais:</h1>
+            <a href="https://wa.me/553391212020" class="fab fa-whatsapp"></a>
+            <a href="https://www.instagram.com/cafezimda_ra/" class="fab fa-instagram"></a>
+            
+        </div>
+       
+        <div class="credit">criado por <span>Meraki Tec</span> || Todos os direitos reservados</div>
+    </div>
+    </section>
+
+</body>
+</html>

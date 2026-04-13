@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafezim da Rá</title>
+    <link rel="icon" href="fotos/iconcoffe.ico" type="image/x-icon">
+      <!--Link Javascript-->
+      <script  async src="script.js"></script>
+      <!-- css  -->
+      <link rel="stylesheet" href="style.css">
+      <!-- link do boxIcons  -->
+      
+       <!-- font awesome cdn link  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+      <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+      <!--Fonte-Google-->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <!--Cabeçalho-->
+        <header class="cabecalho">
+
+            <a href="index.html" class="logo">
+               <img src="fotos/cafezni.png" alt="">
+            </a>
+            <!--Opcoes do cabeçalho-->
+            <nav class="menu-opcoes">
+                <a href="Cafe.html">Café</a>
+                <a href="Dicas.html">Dicas</a>
+                <a href="Sobre.html">Sobre</a>
+                <a href="Contato.html">Contatos</a>
+            </nav>
+            <!--Icones do cabecalho-->
+            <div class="icon">
+                <div class='bx bx-search' id="search-icon"  ></div>
+                <a href="carrinho.html"><div class='bx bx-cart' id="bx-cart" ></div> </a> 
+                <div class='bx bx-menu' id="menu-btn"></div> 
+    
+                 <button class="login-btn">
+                <div class='bx bx-user' id="bx-user">
+
+                </div>
+            </button>
+            </div>
+              <!-- Search Box (barra de pesquisa) -->
+               <div class="search-box">
+                <input type="search" name="" id="" placeholder="Buscar ...">
+               </div>
+          </header>
+          <!--
+          <aside class="filter-menu">
+            <h2>Filtrar por:</h2>
+            <div class="filter-group">
+                <label for="categoria">Categoria</label>
+                <select id="categoria" name="categoria">
+                    <option value="todos">Todos</option>
+                    <option value="categoria1">Categoria 1</option>
+                    <option value="categoria2">Categoria 2</option>
+                    <option value="categoria3">Categoria 3</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="preco">Preço</label>
+                <select id="preco" name="preco">
+                    <option value="todos">Todos</option>
+                    <option value="baixo">Menor preço</option>
+                    <option value="medio">Preço médio</option>
+                    <option value="alto">Maior preço</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="avaliacao">Avaliação</label>
+                <select id="avaliacao" name="avaliacao">
+                    <option value="todos">Todas</option>
+                    <option value="5">★★★★★</option>
+                    <option value="4">★★★★☆</option>
+                    <option value="3">★★★☆☆</option>
+                    <option value="2">★★☆☆☆</option>
+                    <option value="1">★☆☆☆☆</option>
+                </select>
+            </div>
+        </aside> -->
+       <!-- menu de produtos -->
+       <section class="produtos" id="menu">
+        <h1 class="titulos" id="cafes"> Cafés</h1>
+        <div class="box-container">
+    
+            <div class="box">
+                <div class="teste">
+                <img src="fotos/6.jpg" alt="cafezin" class="image cafe1">
+                <img src="fotos/Cafezin.png" alt="cafezin2" class="image cafe12">
+                </div>
+                <h3>Cafezim da Rá</h3>
+                <div class="price">R$40,00 </div>
+                <div class="btn-comprar">
+                <button class="button" onclick="addToCart('Produto 1', 40)">Adicionar ao Carrinho</button></div>
+            </div>
+       
+            <div class="box">
+                <div class="teste">
+                <img src="fotos/7.jpg" alt="" class="image cafe1">
+                <img src="fotos/Cafezin2.png" alt="" class="image cafe12">
+                </div>
+                <h3>Cafezim da Rá II</h3>
+                <div class="price">R$40,00</div>
+                <div class="btn-comprar">
+                <button onclick="addToCart('Produto 1', 40)">Adicionar ao Carrinho</button></div>
+            </div>
+    
+            <div class="box">
+                <div class="teste">
+                <img src="fotos/9.jpg" alt="" class="image cafe1">
+                <img src="fotos/Mares de morro.png" alt="" class="image cafe12">
+                </div>
+                <h3>Mares de Morros I</h3>
+                <div class="price">R$ 32,00</div>
+                <div class="btn-comprar">
+                <button onclick="addToCart('Produto 1', 32)">Adicionar ao Carrinho</button></div>
+            </div>
+    
+            <div class="box">
+                <div class="teste">
+                <img src="fotos/10.jpg" alt="" class="image cafe1">
+                <img src="fotos/Mares de morro 2.png" alt="" class="image cafe12">
+                </div>
+                <h3>Mares de Morros II</h3>
+                <div class="price">R$32,00</div>
+                <div class="btn-comprar">
+                <button onclick="addToCart('Produto 1', 32)">Adicionar ao Carrinho</button></div>
+            </div>
+    
+    
+        </div>
+    </section>
+       <!-- Rodapé  -->
+    <section class="footer">
+          
+        <div class="credit">created by <span>Meraki Tec</span> | all rights reserved</div>
+    </div>
+   
+
+</section>
+
+</body>
+</html>
